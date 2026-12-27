@@ -15,6 +15,7 @@
     .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
     a.card { display: block; padding: 22px; color: inherit; text-decoration: none; background: var(--paper); border: 1px solid #eadaca; border-radius: 14px; box-shadow: 0 8px 22px #7d5b3b12; transition: transform .15s ease, box-shadow .15s ease; }
     a.card:hover { transform: translateY(-2px); box-shadow: 0 12px 28px #7d5b3b24; }
+    .thumb { display: block; width: 100%; height: 150px; margin: -22px -22px 18px; width: calc(100% + 44px); object-fit: cover; }
     h2 { margin: 0 0 7px; font: 700 1.35rem/1.15 Georgia, serif; }
     .hebrew { direction: rtl; text-align: left; }
     .en { color: var(--muted); }
@@ -25,17 +26,15 @@
   <main>
     <header>
       <h1>Lory's Recipe Collection</h1>
-      <p>A personal collection of recipe pages.</p>
+      <p>A personal collection of four recipe pages.</p>
     </header>
     <section class="grid" aria-label="Recipes">
-      <a class="card" href="hamusta_soup.html"><h2 class="hebrew">מרק חמוסטה</h2><div class="en">Hamusta soup</div></a>
-      <a class="card" href="school_buns_tangzhong.html"><h2 class="hebrew">לחמניות בית ספר</h2><div class="en">School buns with Tangzhong</div></a>
-      <a class="card" href="donuts.html"><h2 class="hebrew">דונאטס שמרים ביתיים</h2><div class="en">Homemade yeast donuts</div></a>
-      <a class="card" href="personal_pizzas.html"><h2 class="hebrew">פיצות אישיות</h2><div class="en">Personal pizzas</div></a>
-      <a class="card" href="focaccia_90_hydration.html"><h2>Radio Bakery–Style Focaccia</h2><div class="en">90% hydration version</div></a>
-      <a class="card" href="focaccia.html"><h2>Radio Bakery–Style Focaccia</h2><div class="en">Sausage &amp; chive version</div></a>
+      <a class="card" href="hamusta_soup.html"><img class="thumb" src="hamusta_user.png" alt="Hamusta soup"><h2 class="hebrew">מרק חמוסטה</h2><div class="en">Hamusta soup</div></a>
+      <a class="card" href="school_buns_tangzhong.html"><img class="thumb" src="school_buns.webp" alt="School buns"><h2 class="hebrew">לחמניות בית ספר</h2><div class="en">School buns with Tangzhong</div></a>
+      <a class="card" href="donuts.html"><img class="thumb" src="donuts_user.png" alt="Pink doughnut with sprinkles"><h2 class="hebrew">דונאטס שמרים ביתיים</h2><div class="en">Homemade yeast donuts</div></a>
+      <a class="card" href="focaccia_90_hydration.html"><img class="thumb" src="focaccia.png" alt="Radio Bakery style focaccia"><h2>Radio Bakery–Style Focaccia</h2><div class="en">90% hydration version</div></a>
     </section>
-    <footer>Recipes are for personal use.</footer>
+    <footer>Recipes are for personal use. Doughnut image supplied by the user; source: <a href="https://www.istockphoto.com/photos/pink-donut">iStock</a>. Confirm your license before publishing publicly.</footer>
   </main>
 </body>
 </html>
